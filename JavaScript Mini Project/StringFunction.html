@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        str="firstbit"
+
+        console.log("Length= "+str.length)       //find length of string
+
+        console.log(str.concat("solutions"))         //concating string
+
+        str1="apple"
+        res=str1.includes("l")               //character found or not (true/false)
+        console.log(res)
+
+        str1="apple"
+        res=str1.indexOf("l")          //first occurrence ka index
+        console.log(res)
+
+        res2=str1.lastIndexOf('l')       //last occurrence ka index
+        console.log(res+" "+res2)
+
+        str=["dhoni","virat","raina","yuvraj","jadeja","klrahul","pant","bumrah"]
+
+        for(i=0;i<str.length;i++)
+    {
+        if(str[i].includes('a'))       //find characher 'a' in this array string name
+            console.log(str[i])
+    }
+
+    function filterplayers(str)
+    {
+        
+    }
+
+    str.filter(filterplayers)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

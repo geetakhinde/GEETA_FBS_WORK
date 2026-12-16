@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        arr=[20,30,60,80,10,50]
+        console.log(arr)
+
+        //sort array
+        for(let i=0;i<arr.length-1;i++)
+        {
+            for(let j=0;j<arr.length-i-1;j++)
+            {
+                if(arr[j]>arr[j+1])
+            {
+                let temp=arr[j];
+                arr[j]=arr[j+1]
+                arr[j+1]=temp;
+            }
+            }
+        }
+        console.log("The sorted array is:" +arr)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

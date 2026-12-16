@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Modifier</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    img {
+      transition: all 0.3s ease;
+      border: 5px solid transparent;
+    }
+
+    .controls {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+    }
+
+    input {
+      padding: 8px;
+      width: 120px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Image Editor</h2>
+
+  <img id="myImage" src="https://via.placeholder.com/300" alt="Sample Image" width="300">
+
+  <div class="controls">
+    <input type="text" id="widthInput" placeholder="Width (e.g. 400px)">
+    <input type="text" id="colorInput" placeholder="Border color (e.g. red)">
+    <br>
+    <button onclick="setWidth()">Width</button>
+    <button onclick="setColor()">Color</button>
+    <button onclick="applyChanges()">Apply</button>
+  </div>
+
+  <script>
+    let tempWidth = '';
+    let tempColor = '';
+
+    function setWidth() {
+      const widthVal = document.getElementById('widthInput').value;
+      if (widthVal) {
+        tempWidth = widthVal;
+        alert("Width set to " + tempWidth);
+      }
+    }
+
+    function setColor() {
+      const colorVal = document.getElementById('colorInput').value;
+      if (colorVal) {
+        tempColor = colorVal;
+        alert("Color set to " + tempColor);
+      }
+    }
+
+    function applyChanges() {
+      const img = document.getElementById('myImage');
+      if (tempWidth) img.style.width = tempWidth;
+      if (tempColor) img.style.borderColor = tempColor;
+    }
+  </script>
+
+</body>
+</html>

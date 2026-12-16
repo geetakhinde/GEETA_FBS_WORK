@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormValidation</title>
+    <script src="FormValidation.js"></script>
+</head>
+<body>
+    <form action="/dummy" method="post" id="regform">
+    <h2>Form Validation</h2>
+    Username: <input type="text" id="uname" placeholder="Enter Username"><br><br>
+    Password: <input type="password" id="pass"><br><br>
+    Mobno: <input type="number"><br><br>
+    Gender: <input type="radio" name="gender">Male
+            <input type="radio" name="gender">Female
+            <input type="radio" name="gender">Other<br><br>
+
+    Subjects:<input type="checkbox">Physics
+            <input type="checkbox">Chemistry
+            <input type="checkbox">Mathematics
+            <input type="checkbox">Biology<br><br>
+
+    State: <select>
+             <option value="">--Select State--</option>
+             <option>Maharashtra</option>
+            <option>Gujrat</option>
+            <option>Rajastan</option>
+            <option>Madhya_pradesh</option>
+    </select><br><br>
+
+    <input type="color">
+    <!-- <input type="button" value="Submit" onclick="submitform()"> -->
+    <button onclick="submitform()">Click Here</button>
+    </form>
+    
+</body>
+</html>
